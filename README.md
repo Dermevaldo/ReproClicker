@@ -14,3 +14,5 @@ Os personagens tem variações, alguns aumentam a pontuação por clique e outro
 ## Créditos
 
 A fonte de giz dos pontos é a **Reprova Giz** (`css/ReprovaGiz.woff2`), feita para o [Reprovation Escape](https://github.com/Dermevaldo/ReprovationEscape) a partir da Patrick Hand. Ela segue a SIL Open Font License 1.1 (texto em `css/OFL-ReprovaGiz.txt`) e substitui a antiga "Right Chalk", que só podia ser usada para fins pessoais.
+
+O `Projeto.zip` é um backup antigo do projeto e ainda contém a Right Chalk. Ele fica só como histórico: o jogo não usa nada de dentro dele.
