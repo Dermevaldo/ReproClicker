@@ -1,6 +1,7 @@
 @font-face {
-	font-family: 'FontFoda';
-	src: url('Right Chalk.ttf') format('truetype');
+	/* Reprova Giz: fonte de giz do Reprovation Escape, derivada da Patrick Hand (SIL OFL 1.1, ver OFL-ReprovaGiz.txt) */
+	font-family: 'Reprova Giz';
+	src: url('ReprovaGiz.woff2') format('woff2');
 }
 
 * {
@@ -52,7 +53,7 @@ img.pixel, .sprite, .icone {
 }
 
 .ponto {
-	font-family: FontFoda, sans-serif;
+	font-family: 'Reprova Giz', sans-serif;
 	font-weight: normal;
 	font-size: 2.6em;
 	line-height: 1;
